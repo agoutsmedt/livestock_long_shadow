@@ -14,7 +14,7 @@ p_load(
 )
 
 if ("networkflow" %in% rownames(installed.packages()) == FALSE) {
-  remotes::install_github("agoutsmedt/networkflow")
+  remotes::install_github("agoutsmedt/networkflow@v0.0.9") # former API (overlapping_window...), not the CRAN version
 }
 if ("vite" %in% rownames(installed.packages()) == FALSE) {
   devtools::install_github("ParkerICI/vite")
